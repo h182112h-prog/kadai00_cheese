@@ -1,0 +1,388 @@
+@charset "UTF-8";
+
+/* HEADER */
+.wrap{
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between; /* 左にロゴ、右にメニュー */
+  align-items: flex-start;        /* 上揃え */
+  padding: 12px 24px;
+}
+
+.header_contents_all {
+    /* display:flexを設定 */
+    display: flex;
+    font-size: 21px;
+    gap: 50px;
+    padding: 20px 20px 0 0;
+}
+
+.header_picture img {
+    width: auto
+    height: auto;
+    display: block;
+}
+
+a,a:hover,a:visited{
+    color: inherit;
+    text-decoration: none;
+}
+
+/* MAIN VISUAL */
+
+.mainvisual{
+  position: relative;/*親要素*/
+  background-image: url("../image/mainbg.png");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  }
+
+
+
+
+.p1{
+  position:absolute;/*子要素*/
+  font-weight: bold;
+  top:50%;
+  left:50%;
+  -ms-transform: translate(-50%,-50%);/*ベンダープレフィックス*/
+  -webkit-transform: translate(-50%,-50%);/*ベンダープレフィックス*/
+  transform: translate(-50%,-50%);/*センター寄せの修正*/
+  color: #fff;
+  font-size: 48px;
+  margin: 0!important;/*文字がずれている場合や*/
+  padding: 0!important;/*文字が折り返される場合*/
+}
+
+.p2{
+  position:absolute;/*子要素*/
+  top:60%;
+  left:50%;
+  -ms-transform: translate(-50%,-50%);/*ベンダープレフィックス*/
+  -webkit-transform: translate(-50%,-50%);/*ベンダープレフィックス*/
+  transform: translate(-50%,-50%);/*センター寄せの修正*/
+  color: #fff;
+  font-size: 30px;
+  margin: 0!important;/*文字がずれている場合や*/
+  padding: 0!important;/*文字が折り返される場合*/
+}
+
+/* ABOUT */
+
+h1{
+  display:flex;
+  justify-content: center;
+  font-size: 24px;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+.about_h1{
+  color: #ffd61a;
+}
+
+#about_h2{
+  display:flex;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 60px;
+}
+
+/* .text_line{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+} */
+
+#about_0{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+#about_1{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+#about_2{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+#about_3{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+#about_4{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+#about_5{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 80px;
+}
+
+.about_images{
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0px;
+}
+
+/* COURSE */
+
+#course_1{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+#course_2{
+  display:flex;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 60px;
+}
+
+.course_box {
+  /* display:flex;
+  justify-content: center; */
+  font-size: 16px;
+  /* margin-bottom: 40px; */
+  display: flex;
+  align-items: stretch; /* 高さを揃える */
+}
+
+.course_image {
+  width: 50%; /* 画像とテキストの幅を調整 */
+  /* aspect-ratio: 1 / 1; 正方形を維持したい場合 */
+  object-fit: cover; はみ出し防止
+  box-sizing: border-box; /* パディングとボーダーを含める */
+}
+
+.box {
+  width: 50%;
+  /* aspect-ratio: 1 / 1; 画像と同じ比率 */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* 縦方向中央揃え */
+  padding: 20px;
+  padding: 120px 50px 120px 50px;
+  /* margin: 2em 0; */
+  color: #222222;
+  background: #fafafa;/*背景色*/
+  box-sizing: border-box; /* パディングとボーダーを含める */
+}
+
+.course_h2{
+  font-size: 24px;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+/* NEWS */
+
+#news_h2{
+  display:flex;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 60px;
+}
+
+#news_boxs {
+  display: flex;
+  justify-content: center;
+  gap:30px;
+  margin-bottom: 60px;
+  /* align-items: center;   */
+}
+
+.news_box:hover{
+  background-color: #edeeea;
+}
+  
+.news_image{
+  width: 300px;
+  height: auto;
+  /* display: block;  */
+}
+
+.news_date{
+  width: 300px;
+  font-size: 16px;
+  margin-top: 30px;
+  margin-bottom: 24px;
+}
+.news_text{
+  width: 300px;
+  font-size: 16px;
+  /* margin-top: 30px; */
+  line-height: 24px;
+}
+
+.button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 60px;
+  margin:0 auto;
+  width: 300px;
+  height: 60px;
+  background-color:rgb(241, 206, 102);
+}
+
+.button_text{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+.button:hover{
+  background-color: #3c24ed;
+}
+
+/* ACCESS */
+
+#access_grayBox{
+  background-color: rgb(223, 222, 222);
+  padding-top: 60px;
+  padding-bottom: 60px;
+  margin: 60px 0 60px 0;
+}
+
+#access_h1{
+  display:flex;
+  justify-content: center;
+  font-size: 24px;
+  margin:0 0 30px 0;
+  font-weight: 700;
+}
+
+#access_h2{
+  display:flex;
+  justify-content: center;
+  font-size: 18px;
+  margin:0 0 60px 0;
+}
+
+#map{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+#access_text{
+  display:flex;
+  justify-content: center;
+  font-size: 20px;
+  /* margin-bottom: 60px; */
+  line-height: 50px;
+}
+
+#contact_text{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 70px;
+  line-height: 18px;
+}
+
+#contact_h2{
+  margin-bottom: 60px;
+  font-size: 18px;
+}
+#contact_p2{
+  margin-bottom: 30px;
+}
+
+
+#contact_table{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  /* width: 328px;
+  height: 36px; */
+  /* border:1px solid #bfbfbf;
+  border-collapse: collapse; */
+}
+
+tr{
+    width: 640px;
+  height: auto;
+  border-bottom:2px solid #0000;
+
+}
+#table_fist{
+  border-top:2px solid #0000;
+}
+
+.table_second{
+  border-right: 2px solid #0000;
+  padding: 0 64px 0 16px;
+  font-size: 18px;
+  width: 240px;
+}
+
+td{
+  padding-top:8px;
+  padding-bottom:8px;
+  padding-left: 8px;
+  font-size: 16px;
+}
+
+th,td{
+  /* border:1px solid #bfbfbf; */
+  text-align: left;
+  vertical-align: middle;
+}
+.checkbox_item{
+  display: block;
+  margin-bottom: 24px;
+}
+
+.input_form {
+  width: 328px;
+  height: 36px;
+  box-sizing: border-box;
+  font-size: 16px;
+  border: 1px solid #bfbfbf;
+
+}
+textarea{
+  border:  1px solid #bfbfbf;
+  width: 328px;
+}
+
+#footer{
+  background-color: #707070;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top:30px;
+  padding-bottom:30px;
+  margin-top: 140px;
+  color: white;
+}
